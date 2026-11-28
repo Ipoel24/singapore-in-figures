@@ -1,0 +1,81 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Population — Singapore in Figures</title>
+<meta name="description" content="Singapore's population: twelve-year series, composition by resident status, age pyramid, ethnic shares and ageing.">
+<link rel="stylesheet" href="style.css">
+<script type="module" src="site.js"></script>
+</head>
+<body data-page="population">
+<header class="masthead"><div class="wrap">
+<a class="wordmark" href="index.html">Singapore in Figures</a>
+<span class="tagline">The country's official numbers, in one place.</span>
+<nav>
+<a data-nav="home" href="index.html">Home</a>
+<a data-nav="population" href="population.html">Population</a>
+<a data-nav="economy" href="economy.html">Economy</a>
+<a data-nav="prices" href="prices.html">Prices</a>
+<a data-nav="labour" href="labour.html">Labour</a>
+<a data-nav="regions" href="regions.html">Regions</a>
+<a data-nav="housing" href="housing.html">Housing</a>
+<a data-nav="education" href="education.html">Education</a>
+</nav>
+</div></header>
+<main><div class="wrap">
+<h1>Population</h1>
+<p class="lede">6.04 million people at June 2024, the first count above six million. Residents grew 0.8%; almost all of the year's growth came from non-residents.</p>
+
+<section>
+<h2>Total population, 2014–2025</h2>
+<div class="chart" id="population-line"></div>
+<p class="source">Source: Department of Statistics, end-June counts. The 2021 fall is the pandemic count: citizens and permanent residents away for 12 months or more are left out of the register count.</p>
+</section>
+
+<section>
+<h2>Who counts as whom, June 2024</h2>
+<table>
+<thead><tr><th>Group</th><th class="num">People</th><th class="num">Change on 2023</th></tr></thead>
+<tbody id="composition"></tbody>
+</table>
+<p class="source">Source: National Population and Talent Division, Population in Brief 2024.</p>
+</section>
+
+<section>
+<h2>Age pyramid, 2024</h2>
+<p class="section-intro">Five-year age groups, male on the left and female on the right. The narrow base is the story: fertility below replacement and a rising share of older people.</p>
+<div class="controls" id="pyramid-toggle" role="group" aria-label="Pyramid units">
+<button type="button" data-mode="count" aria-pressed="true">Thousands of people</button>
+<button type="button" data-mode="share" aria-pressed="false">Share of total</button>
+</div>
+<div class="chart" id="pyramid"></div>
+<p class="source">Source: United Nations, World Population Prospects 2024 (mid-year estimate, 5.83 million). The UN estimate counts differently from the DOS register count of 6.04 million; the shape, not the total, is what this chart shows.</p>
+</section>
+
+<section>
+<h2>Ageing</h2>
+<table>
+<thead><tr><th>Measure</th><th class="num">Value</th><th class="num">Vintage</th></tr></thead>
+<tbody id="ageing"></tbody>
+</table>
+<p class="source">Source: Department of Statistics. Residents under 15 fell from 23.0% in 1994 to 14.0% in 2024; residents 65 and over rose from 6.0% to 18.0% over the same span.</p>
+</section>
+
+<section>
+<h2>Resident age structure, 2024</h2>
+<div class="chart" id="age-bands"></div>
+<p class="source">Source: Department of Statistics, resident population shares.</p>
+</section>
+
+<section>
+<h2>Resident ethnic composition, 2024</h2>
+<div class="chart" id="ethnic"></div>
+<p class="source">Source: Department of Statistics, resident population shares.</p>
+</section>
+</div></main>
+<footer class="site"><div class="wrap">
+<p>Singapore in Figures is an independent presentation of official statistics. It is not affiliated with the Department of Statistics or the National Population and Talent Division.</p>
+</div></footer>
+</body>
+</html>

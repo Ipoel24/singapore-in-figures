@@ -1,0 +1,69 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Regions — Singapore in Figures</title>
+<meta name="description" content="Singapore's five planning regions and largest planning areas, with resident population, area and density. Searchable and sortable.">
+<link rel="stylesheet" href="style.css">
+<script type="module" src="site.js"></script>
+</head>
+<body data-page="regions">
+<header class="masthead"><div class="wrap">
+<a class="wordmark" href="index.html">Singapore in Figures</a>
+<span class="tagline">The country's official numbers, in one place.</span>
+<nav>
+<a data-nav="home" href="index.html">Home</a>
+<a data-nav="population" href="population.html">Population</a>
+<a data-nav="economy" href="economy.html">Economy</a>
+<a data-nav="prices" href="prices.html">Prices</a>
+<a data-nav="labour" href="labour.html">Labour</a>
+<a data-nav="regions" href="regions.html">Regions</a>
+<a data-nav="housing" href="housing.html">Housing</a>
+<a data-nav="education" href="education.html">Education</a>
+</nav>
+</div></header>
+<main><div class="wrap">
+<h1>Regions</h1>
+<p class="lede">Five planning regions divide the island, and 55 planning areas divide the regions. The Central region holds the most residents; the North-East is the densest.</p>
+
+<section>
+<h2>Resident population by region, June 2025</h2>
+<div class="chart" id="region-bars"></div>
+<div class="controls">
+<label for="sort-region">Sort regions by</label>
+<select id="sort-region">
+<option value="pop">Population, largest first</option>
+<option value="density">Density, densest first</option>
+<option value="name">Name, A to Z</option>
+</select>
+</div>
+<table>
+<thead><tr><th>Region</th><th class="num">Residents</th><th class="num">Area, km²</th><th class="num">Density, per km²</th><th class="num">Planning areas</th><th>Regional centre</th></tr></thead>
+<tbody id="region-table"></tbody>
+</table>
+<p class="source">Source: Department of Statistics, June 2025 estimates of the resident population; areas from the Urban Redevelopment Authority planning regions. Density is residents divided by area.</p>
+</section>
+
+<section>
+<h2>Largest planning areas</h2>
+<p class="section-intro">The eleven largest planning areas by resident population. Search by name or narrow to one region.</p>
+<div class="controls">
+<label for="area-search">Search</label>
+<input id="area-search" type="search" placeholder="e.g. Tampines" aria-label="Search planning areas">
+<label for="area-filter">Region</label>
+<select id="area-filter"></select>
+</div>
+<p class="source" id="area-count"></p>
+<table>
+<thead><tr><th>Planning area</th><th>Region</th><th class="num">Residents, June 2025</th></tr></thead>
+<tbody id="area-table"></tbody>
+</table>
+<p class="source">Source: Department of Statistics, June 2025 estimates. Six planning areas have no residents at all: the two water catchments, Changi Bay, Marina East, Marina South and Simpang.</p>
+</section>
+</div></main>
+<footer class="site"><div class="wrap">
+<p>Singapore in Figures is an independent presentation of official statistics. It is not affiliated with the Department of Statistics or the Urban Redevelopment Authority.</p>
+</div></footer>
+</body>
+</html>

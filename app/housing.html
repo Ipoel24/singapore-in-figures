@@ -1,0 +1,72 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Housing — Singapore in Figures</title>
+<meta name="description" content="Singapore's housing: the HDB resale price index and resale transactions in 2024, and what home ownership looks like.">
+<link rel="stylesheet" href="style.css">
+<script type="module" src="site.js"></script>
+</head>
+<body data-page="housing">
+<header class="masthead"><div class="wrap">
+<a class="wordmark" href="index.html">Singapore in Figures</a>
+<span class="tagline">The country's official numbers, in one place.</span>
+<nav>
+<a data-nav="home" href="index.html">Home</a>
+<a data-nav="population" href="population.html">Population</a>
+<a data-nav="economy" href="economy.html">Economy</a>
+<a data-nav="prices" href="prices.html">Prices</a>
+<a data-nav="labour" href="labour.html">Labour</a>
+<a data-nav="regions" href="regions.html">Regions</a>
+<a data-nav="housing" href="housing.html">Housing</a>
+<a data-nav="education" href="education.html">Education</a>
+</nav>
+</div></header>
+<main><div class="wrap">
+<h1>Housing</h1>
+<p class="lede">Nine in ten residents own their home, most of them in a flat built by the Housing and Development Board. Resale prices rose 9.7% in 2024, the fastest in three years, while 28,986 flats changed hands.</p>
+
+<section>
+<h2>Resale Price Index, 2024</h2>
+<p class="section-intro">The HDB Resale Price Index, 2009 = 100, by quarter. The 2024 rise was 9.7% for the year, against 4.9% in 2023.</p>
+<div class="chart" id="housing-rpi"></div>
+<p class="source">Source: Housing and Development Board, quarterly releases.</p>
+</section>
+
+<section>
+<h2>One quarter at a glance</h2>
+<p class="section-intro">Pick a quarter and the index and the number of resale transactions for it appear together.</p>
+<div class="controls">
+<label for="housing-quarter">Quarter</label>
+<select id="housing-quarter"></select>
+</div>
+<table>
+<thead><tr><th>Measure</th><th class="num">Value</th><th>Source</th></tr></thead>
+<tbody id="housing-quarter-out"></tbody>
+</table>
+</section>
+
+<section>
+<h2>Resale transactions by year</h2>
+<table>
+<thead><tr><th>Year</th><th class="num">Resale transactions</th></tr></thead>
+<tbody id="housing-tx"></tbody>
+</table>
+<p class="source">Source: Housing and Development Board. 2024 was the highest count since 2021.</p>
+</section>
+
+<section>
+<h2>The market in six numbers</h2>
+<table>
+<thead><tr><th>Measure</th><th class="num">Value</th><th>Note</th><th>Source</th></tr></thead>
+<tbody id="housing-facts"></tbody>
+</table>
+<p class="source">Source: Housing and Development Board, 4Q 2024 release. A million-dollar flat is one that sold for S$1 million or more.</p>
+</section>
+</div></main>
+<footer class="site"><div class="wrap">
+<p>Singapore in Figures is an independent presentation of official statistics. It is not affiliated with the Housing and Development Board.</p>
+</div></footer>
+</body>
+</html>

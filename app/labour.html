@@ -1,0 +1,54 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Labour — Singapore in Figures</title>
+<meta name="description" content="Singapore's labour market: unemployment by group 2020–2024, employment and median income.">
+<link rel="stylesheet" href="style.css">
+<script type="module" src="site.js"></script>
+</head>
+<body data-page="labour">
+<header class="masthead"><div class="wrap">
+<a class="wordmark" href="index.html">Singapore in Figures</a>
+<span class="tagline">The country's official numbers, in one place.</span>
+<nav>
+<a data-nav="home" href="index.html">Home</a>
+<a data-nav="population" href="population.html">Population</a>
+<a data-nav="economy" href="economy.html">Economy</a>
+<a data-nav="prices" href="prices.html">Prices</a>
+<a data-nav="labour" href="labour.html">Labour</a>
+<a data-nav="regions" href="regions.html">Regions</a>
+<a data-nav="housing" href="housing.html">Housing</a>
+<a data-nav="education" href="education.html">Education</a>
+</nav>
+</div></header>
+<main><div class="wrap">
+<h1>Labour</h1>
+<p class="lede">Unemployment averaged 2.0% in 2024, and employment reached 4,047,200 at the end of the year. The median full-time resident earned S$5,500 a month before tax, including employer CPF contributions.</p>
+
+<section>
+<h2>Unemployment rate, 2020–2024</h2>
+<p class="section-intro">Three rates, one survey. The overall rate covers everyone working here; the resident rate covers citizens and permanent residents; the citizen rate covers citizens only. That is why the resident rate sits above the overall one.</p>
+<div class="controls" id="unemployment-toggle" role="group" aria-label="Unemployment series">
+<button type="button" data-series="overall" aria-pressed="true">Overall</button>
+<button type="button" data-series="resident" aria-pressed="false">Resident</button>
+<button type="button" data-series="citizen" aria-pressed="false">Citizen</button>
+</div>
+<div class="chart" id="unemployment-chart"></div>
+<p class="source">Source: Ministry of Manpower, Labour Force Survey, annual averages of seasonally adjusted rates.</p>
+</section>
+
+<section>
+<h2>Levels</h2>
+<table>
+<thead><tr><th>Measure</th><th class="num">Value</th><th>Note</th><th>Source</th></tr></thead>
+<tbody id="labour-levels"></tbody>
+</table>
+</section>
+</div></main>
+<footer class="site"><div class="wrap">
+<p>Singapore in Figures is an independent presentation of official statistics. It is not affiliated with the Ministry of Manpower or the Ministry of Trade and Industry.</p>
+</div></footer>
+</body>
+</html>

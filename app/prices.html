@@ -1,0 +1,69 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Prices — Singapore in Figures</title>
+<meta name="description" content="Singapore's prices: CPI by year, core CPI, and a calculator that reprices a sum between 2019 and 2024.">
+<link rel="stylesheet" href="style.css">
+<script type="module" src="site.js"></script>
+</head>
+<body data-page="prices">
+<header class="masthead"><div class="wrap">
+<a class="wordmark" href="index.html">Singapore in Figures</a>
+<span class="tagline">The country's official numbers, in one place.</span>
+<nav>
+<a data-nav="home" href="index.html">Home</a>
+<a data-nav="population" href="population.html">Population</a>
+<a data-nav="economy" href="economy.html">Economy</a>
+<a data-nav="prices" href="prices.html">Prices</a>
+<a data-nav="labour" href="labour.html">Labour</a>
+<a data-nav="regions" href="regions.html">Regions</a>
+<a data-nav="housing" href="housing.html">Housing</a>
+<a data-nav="education" href="education.html">Education</a>
+</nav>
+</div></header>
+<main><div class="wrap">
+<h1>Prices</h1>
+<p class="lede">Consumer prices rose 2.4% in 2024, half the 4.8% of 2023. By December the year-on-year rate was down to 1.6%.</p>
+
+<section>
+<h2>CPI, all items, annual change</h2>
+<div class="chart" id="cpi-chart"></div>
+<p class="source">Source: Department of Statistics, CPI annual averages.</p>
+</section>
+
+<section>
+<h2>Core CPI</h2>
+<p class="section-intro">Core inflation leaves out accommodation and private transport, the two items the Monetary Authority of Singapore strips out when it reads underlying price pressure.</p>
+<table>
+<thead><tr><th>Measure</th><th class="num">Value</th></tr></thead>
+<tbody id="core-cpi"></tbody>
+</table>
+<p class="source">Source: Monetary Authority of Singapore; Department of Statistics, CPI December 2024.</p>
+</section>
+
+<section>
+<h2>What a dollar used to buy</h2>
+<p class="section-intro">Reprice a sum between any two years from 2019 to 2024 using the CPI index. The index is built from the annual changes above, with 2019 set to 100.</p>
+<div class="controls">
+<label for="calc-amount">Amount, S$</label>
+<input id="calc-amount" type="number" min="1" step="1" value="100">
+<label for="calc-from">From</label>
+<select id="calc-from"></select>
+<label for="calc-to">To</label>
+<select id="calc-to"></select>
+</div>
+<p class="calc-result" id="calc-result" aria-live="polite"></p>
+<table>
+<thead><tr><th>Year</th><th class="num">CPI index (2019 = 100)</th></tr></thead>
+<tbody id="cpi-index"></tbody>
+</table>
+<p class="source">Source: Department of Statistics CPI annual changes, indexed by this site. A basket is an average; what you actually paid depends on what you bought.</p>
+</section>
+</div></main>
+<footer class="site"><div class="wrap">
+<p>Singapore in Figures is an independent presentation of official statistics. It is not affiliated with the Department of Statistics or the Monetary Authority of Singapore.</p>
+</div></footer>
+</body>
+</html>
